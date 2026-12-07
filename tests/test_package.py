@@ -189,7 +189,6 @@ def test_npm_package_license_from_selected_release(mock_get):
     assert packages_0_8_0[0].declared_license == "Apache-2.0"
 
 
-
 @mock.patch("fetchcode.package.get_response")
 def test_pypi_packages(mock_get):
     side_effect = [load_json("tests/data/pypi_mock_data.json")]
